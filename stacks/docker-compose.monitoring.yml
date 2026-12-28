@@ -17,7 +17,7 @@ services:
       readme.description: Portainer edge agent.
       readme.links.github: https://github.com/portainer/agent
   zabbix-agent:
-    image: zabbix/zabbix-agent:7.4.16-alpine@sha256:d0f29552702656b42773c2bb19938865780513894c68b5c7e5867abc7cb30946
+    image: zabbix/zabbix-agent:7.4.17-alpine@sha256:6a5cafb4c0cd7a9b93695b20cb1920bef55f738a811a828d7fec653e92b767dc
     container_name: zabbix-agent
     volumes:
       - /dev:/dev:ro
